@@ -1,21 +1,95 @@
-# 💫 About Me:
-🛠 I’m currently working on<br>Generative AI (GenAI) projects and building intelligent AI Agents to solve real-world problems.<br><br>🤝 I’m looking to collaborate on<br>Hackathons, open-source AI/ML tools, and student-driven innovation projects.<br><br>🙌 I’m looking for help with<br>Skill development in software engineering and expanding my professional network.<br><br>🌱 I’m currently learning<br>Full Stack Web Development and Java for scalable application building.<br><br>💬 Ask me about<br>AI/ML applications, deep learning workflows, financial analytics, and how I blend creativity with technology (based on what you've seen from my projects).<br><br>⚡ Fun fact<br>I’m fascinated by quantitative finance and love exploring algorithmic trading strategies in my spare time.
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey,%20I'm%20Tharun%20👋&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=I%20build%20things%20with%20AI&descAlignY=58&descSize=20" alt="Hey, I'm Tharun" />
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=620&lines=Turning+ideas+into+working+products;Tinkering+with+GenAI+and+AI+agents;Automating+the+boring+stuff;Reading+charts+for+fun+%F0%9F%93%88" alt="Typing intro" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tharun_kumar_666) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tharun-kumar-b8b92b215) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tharunkumarm2405@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/tharun-kumar-m-b8b92b215/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tharunkumarm2405@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/tharun_kumar_666"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=tharunkumar666&style=flat-square&color=2c5364&label=Profile+views" alt="Profile views" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=tharunkumar666&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=tharunkumar666&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tharunkumar666&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=tharunkumar666&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+### 🧠 A bit about me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I like taking a messy problem and turning it into something people actually use. Most days that means mixing **GenAI**, a bit of **full-stack**, and a lot of **product thinking**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+By day I work on product and community at **FYERS**, where I contribute to AI-powered workflows and automation that make everyday operations more efficient. Alongside work, I'm pursuing my **M.Tech in AI & Data Science at IIT Patna**, exploring how technology can solve real-world problems.
+
+When I'm not coding, I'm probably staring at market charts and testing trading ideas that may or may not work. 📉📈
+
+```yaml
+right_now:
+  building:  GenAI apps and AI agents
+  learning:  DSA, backend systems, system design
+  open_to:   hackathons, open source, fun AI collabs
+```
+
+### 🚀 Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**💰 FinSage AI**<br/>
+A chatty financial assistant that turns your numbers into insights.<br/>
+<sub>React · FastAPI · Supabase · Gemini</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 SaathVerse**<br/>
+A campus super-app, built for students and locked to college emails.<br/>
+<sub>TypeScript · Supabase</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🩺 Pneumonia Detection**<br/>
+Teaching a model to spot pneumonia in chest X-rays.<br/>
+<sub>Python · Deep Learning · CV</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**⠿ Braille & Voice Translation**<br/>
+Assistive tech for more accessible communication. Became an IEEE paper.<br/>
+<sub>Python · AI/ML</sub>
+
+</td>
+</tr>
+</table>
+
+### 🛠️ What I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,react,tailwind,fastapi,postgres,supabase,tensorflow,pytorch,sklearn,git,linux&theme=dark&perline=14" alt="Tech stack" />
+</p>
+
+### ✨ Some highlights
+
+🥇 Won **Utkarsh 2023** &nbsp;·&nbsp; 🥈 Runner-up at **IIT Bombay TechFest** &nbsp;·&nbsp; ⚡ **FYERS Spot Award** &nbsp;·&nbsp; 📄 **IEEE** co-author
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tharunkumar666&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=tharunkumar666&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <i>Building, learning, and shipping one project at a time.</i><br/>
+  <sub>Say hi if you want to build something together 🤝</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
+</p>
