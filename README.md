@@ -85,6 +85,12 @@ Assistive tech for more accessible communication. Became an IEEE paper.<br/>
   <img src="https://streak-stats.demolab.com?user=tharunkumar666&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 </p>
 
+### ✍️ Random dev quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</p>
+
 <p align="center">
   <i>Building, learning, and shipping one project at a time.</i><br/>
   <sub>Say hi if you want to build something together 🤝</sub>
