@@ -99,7 +99,7 @@ Assistive tech for more accessible communication. Became an IEEE paper.<br/>
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tharunkumar666&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tharunkumar666&theme=tokyonight" height="165" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=tharunkumar666&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 </p>
 
