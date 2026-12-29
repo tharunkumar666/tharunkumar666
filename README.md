@@ -37,16 +37,32 @@ right_now:
 <tr>
 <td width="50%" valign="top">
 
-**💰 FinSage AI**<br/>
-A chatty financial assistant that turns your numbers into insights.<br/>
-<sub>React · FastAPI · Supabase · Gemini</sub>
+**💰 [FinSage](https://fin-sage-olive.vercel.app)**<br/>
+A personal-finance workspace for young investors in India: stocks, funds, debts and goals in ₹, with buy and sell records, yearly returns (XIRR), a value-over-time chart, NSE market data and AI that explains without recommending.<br/>
+<sub>React · TypeScript · Supabase · Gemini · <a href="https://github.com/tharunkumar666/finSage">code</a></sub>
 
 </td>
 <td width="50%" valign="top">
 
-**🎓 SaathVerse**<br/>
-A campus super-app, built for students and locked to college emails.<br/>
-<sub>TypeScript · Supabase</sub>
+**🎓 [SaathVerse](https://saathverse.com)**<br/>
+One platform for a campus: find classmates by skill, end-to-end encrypted chat, clubs, hackathon teams and startups, locked to college emails. Live, built with a team of three.<br/>
+<sub>React · TypeScript · Supabase · Cloudflare Workers</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🧭 [Haven](https://haven-d3h.pages.dev)**<br/>
+College students find another student travelling the same route home, with a fog and cold reading for the route before they leave.<br/>
+<sub>AWS Lambda · DynamoDB · Cognito · Bedrock · <a href="https://github.com/tharunkumar666/haven">code</a></sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🌙 [Night Shift Crew](https://github.com/tharunkumar666/night-shift-crew)**<br/>
+AI agents that fix SonarQube issues overnight and leave pull requests to review. In its first real night: 6.5 hours unattended, 12 pull requests that passed every check, none merged without a person.<br/>
+<sub>TypeScript · Omega · SonarQube · Amazon Bedrock</sub>
 
 </td>
 </tr>
@@ -67,6 +83,8 @@ Assistive tech for more accessible communication. Became an IEEE paper.<br/>
 </td>
 </tr>
 </table>
+
+<p align="center"><a href="https://tharunkumar666.github.io/tharun-portfolio/"><b>See the full portfolio →</b></a></p>
 
 ### 🛠️ What I work with
 
